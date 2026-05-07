@@ -1,0 +1,11 @@
+# IDE / системное
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# Output / временные
+output/
+/tmp/
+*.log
+node_modules/

@@ -1,0 +1,85 @@
+{
+  "_comment": "Типографика Кидней.Практикум — Roboto Condensed",
+  "_version": "1.0.0",
+
+  "font_family": {
+    "primary": "Roboto Condensed",
+    "fallback": "Arial Narrow, sans-serif"
+  },
+
+  "weights": {
+    "light": 300,
+    "regular": 400,
+    "medium": 500,
+    "bold": 700,
+    "black": 900
+  },
+
+  "scale": {
+    "display": {
+      "size": "72px",
+      "weight": "black",
+      "line_height": "1.0",
+      "letter_spacing": "-0.02em",
+      "case": "uppercase",
+      "usage": "Главные заголовки на больших постерах"
+    },
+    "h1": {
+      "size": "48px",
+      "weight": "bold",
+      "line_height": "1.1",
+      "case": "uppercase",
+      "usage": "Заголовок темы курса/лекции"
+    },
+    "h2": {
+      "size": "36px",
+      "weight": "bold",
+      "line_height": "1.2",
+      "case": "uppercase",
+      "usage": "Подзаголовки, ФИО спикеров"
+    },
+    "h3": {
+      "size": "24px",
+      "weight": "medium",
+      "line_height": "1.3",
+      "usage": "Секции"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "regular",
+      "line_height": "1.5",
+      "usage": "Основной текст, описания"
+    },
+    "small": {
+      "size": "14px",
+      "weight": "regular",
+      "line_height": "1.4",
+      "usage": "Должность спикера, подписи"
+    },
+    "tiny": {
+      "size": "11px",
+      "weight": "light",
+      "line_height": "1.4",
+      "usage": "Лицензия, мелкий текст"
+    },
+    "cta": {
+      "size": "20px",
+      "weight": "bold",
+      "line_height": "1.2",
+      "usage": "Призыв к действию, цена, дата старта"
+    }
+  },
+
+  "rules": {
+    "headlines": "ВЕРХНИЙ РЕГИСТР, Bold/Black",
+    "speaker_name": "ФАМИЛИЯ ИМЯ ОТЧЕСТВО — ВЕРХНИМ РЕГИСТРОМ Bold",
+    "speaker_role": "обычным регистром, Light/Regular",
+    "dates": "Цифры + месяц прописью (24 июля)",
+    "prices": "Цифры с пробелом (22 500 ₽), Bold"
+  },
+
+  "forbidden": {
+    "panton": "Шрифт Panton — это шрифт клиники Кидней. НЕ использовать в Практикуме.",
+    "decorative": "Декоративные/скриптовые шрифты не подходят для образовательной аудитории."
+  }
+}

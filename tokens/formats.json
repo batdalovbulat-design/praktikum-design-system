@@ -1,0 +1,64 @@
+{
+  "_comment": "Типовые форматы для Practicum",
+  "_version": "1.0.0",
+
+  "social": {
+    "instagram_post": {
+      "width": 1080,
+      "height": 1080,
+      "ratio": "1:1",
+      "usage": "Карточка спикера, анонс"
+    },
+    "instagram_post_vertical": {
+      "width": 1080,
+      "height": 1350,
+      "ratio": "4:5",
+      "usage": "Постер курса, главный анонс"
+    },
+    "instagram_story": {
+      "width": 1080,
+      "height": 1920,
+      "ratio": "9:16",
+      "usage": "Сторис"
+    },
+    "telegram_post": {
+      "width": 1280,
+      "height": 720,
+      "ratio": "16:9",
+      "usage": "Пост в Telegram"
+    }
+  },
+
+  "print": {
+    "flyer_a5": {
+      "width": 148,
+      "height": 210,
+      "unit": "mm",
+      "bleed": 3,
+      "usage": "Листовка с расписанием"
+    },
+    "poster_a3": {
+      "width": 297,
+      "height": 420,
+      "unit": "mm",
+      "bleed": 3,
+      "usage": "Постер для повешения в клинике"
+    },
+    "brochure_eurofold": {
+      "width": 297,
+      "height": 210,
+      "unit": "mm",
+      "bleed": 3,
+      "panels": 3,
+      "usage": "Евробуклет программы"
+    }
+  },
+
+  "presentations": {
+    "slide_16_9": {
+      "width": 1920,
+      "height": 1080,
+      "usage": "Слайд презентации лекции"
+    }
+  }
+}
